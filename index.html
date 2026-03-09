@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Minha Loja</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">MINHA LOJA</div>
+
+<input type="text" id="busca" placeholder="Buscar produtos...">
+
+<nav>
+<a href="#">Início</a>
+<a href="#produtos">Produtos</a>
+<a href="#contato">Contato</a>
+</nav>
+
+<div class="carrinho-btn" onclick="abrirCarrinho()">
+🛒 <span id="contador">0</span>
+</div>
+
+</header>
+
+<section class="banner">
+
+<h1>Bem-vindo à nossa loja</h1>
+<p>Produtos de qualidade com ótimos preços</p>
+
+</section>
+
+<section id="produtos">
+
+<h2>Produtos</h2>
+
+<div class="grid-produtos" id="listaProdutos"></div>
+
+</section>
+
+<section id="contato">
+
+<h2>Contato</h2>
+
+<p>Email: contato@minhaloja.com</p>
+<p>WhatsApp: (00) 00000-0000</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Minha Loja - Todos os direitos reservados</p>
+
+</footer>
+
+<div id="carrinho">
+
+<h2>Carrinho</h2>
+
+<div id="itensCarrinho"></div>
+
+<div class="total" id="total"></div>
+
+<a id="finalizar" target="_blank" class="botao">
+Finalizar compra
+</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
